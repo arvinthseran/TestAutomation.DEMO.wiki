@@ -9,3 +9,15 @@
  * Expected Result : Thank You message should be displayed 
  * Actual Result : No acknowledgement message is displayed
  * Test Coverage : 003 - Scenario: Thank You Message is displayed after Successful Submission
+
+###003 - Bug - Office availability time is not mentioned
+ * Description : Office availability time is not mentioned in Contact Page
+ * Expected Result : A line similar to "Available from 9am to 5pm, 5 days a week" should be mentioned under phone number for each office location
+ * Actual Result : Office availability time is not mentioned
+
+###004 - Bug - Mandatory field should be labelled with star in red color (*)
+ * Description : Mandatory field in the contact page are not explicitly labelled with red star
+ * Expected Result : A red star should be displayed on top left corner of the field label
+ * Actual Result : No visible indication for mandatory fields
+
+
