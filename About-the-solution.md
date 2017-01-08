@@ -1,4 +1,3 @@
-Welcome to the TestAutomation.DEMO wiki!
 
 #About the solution
 To achieve maintainability, extensibility and code separation, TestAutomation.DEMO has 4 projects 
